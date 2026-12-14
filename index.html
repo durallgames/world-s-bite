@@ -54,7 +54,7 @@
       <div class="details">
         <strong>Developer:</strong> Dural Games<br>
         <strong>Android package and iOS bundle ID</strong> <code>com.duralgames.worldbites</code><br>
-        <strong>Last updated</strong> <time datetime="2026-12-12">12 December 2026</time><br>
+        <strong>Last updated</strong> <time datetime="2026-12-14">14 December 2026</time><br>
         <strong>Privacy contact:</strong>
         <a href="mailto:durallgames@gmail.com">durallgames@gmail.com</a>
       </div>
@@ -97,28 +97,39 @@
     <section>
       <h2>Advertising</h2>
       <p>
-        The iPhone and iPad version does not display ads. In this version,
-        the game disables advertising storage, the use of analytics data
-        for advertising, and ad personalisation in Firebase.
+        Version 0.1.21 on iPhone and iPad has no ads. Starting with version
+        0.1.22, the game may show a banner at the bottom of the screen
+        and a full-screen ad when you unlock a new country. You can play
+        and unlock countries even when ads are unavailable.
+      </p>
+      <p>
+        On iPhone and iPad, the game requests non-personalised ads from
+        Google AdMob in versions with ads. The game keeps advertising storage, the use of
+        analytics data for advertising and ad personalisation disabled
+        in Firebase. Your Firebase choices are separate from ad preferences.
       </p>
       <p>
         Versions that include advertising use Google AdMob to display ads,
-        measure their performance and detect fraud or invalid traffic. The
-        Google Mobile Ads SDK may send the following information directly
-        from your device to Google:
+        measure their performance and detect fraud or invalid traffic.
+        The Google Mobile Ads SDK may send the following data to Google
+        for advertising, analytics and troubleshooting.
       </p>
       <ul>
         <li>Your IP address, which can be used to estimate your approximate location.</li>
-        <li>Device identifiers, such as the Android advertising ID and app set ID.</li>
+        <li>Device identifiers, such as the Android advertising ID and app set ID or iOS identifiers scoped to the app or developer.</li>
         <li>App and ad interactions, including launches, ad views, video views and taps.</li>
-        <li>Device and app information, errors and technical diagnostics about SDK performance.</li>
+        <li>Device and app information, crash logs and performance details such as launch time.</li>
       </ul>
       <p>
-        Ad personalisation depends on your region, device settings and privacy
-        choices. Non-personalised ads may still involve data processing, for
-        example to measure an impression or detect fraud.
+        On Android, ad personalisation depends on your region, device settings
+        and privacy choices. On iOS, Google may associate ad views, app activity,
+        approximate location and performance data with a device identifier.
+        Non-personalised ads may still involve data processing, for
+        example to measure an impression, limit how often an ad appears
+        or detect fraud.
         <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from partner apps</a> ·
-        <a href="https://developers.google.com/admob/unity/privacy/play-data-disclosure">Google Mobile Ads data disclosures</a>.
+        <a href="https://developers.google.com/admob/unity/privacy/play-data-disclosure">Google Mobile Ads data disclosures for Android</a> ·
+        <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google Mobile Ads data disclosures for iOS</a>.
       </p>
     </section>
 
@@ -243,6 +254,12 @@
         off independently. Tap <strong>Save</strong> and restart the game for changes
         to crash reporting to take full effect. You can play with both options off.
         These switches do not grant permission to personalise ads.
+      </p>
+      <p>
+        On iOS 0.1.22 and later, Google displays an ad privacy message where required. To review
+        or change your choices, open <strong>Settings → Data preferences →
+        Ad privacy choices</strong>. This option appears when Google makes
+        the form available for your device and region.
       </p>
       <p>
         The choices that apply to advertising, analytics and diagnostics
